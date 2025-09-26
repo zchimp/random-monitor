@@ -1,0 +1,12 @@
+server:
+  port: 8000
+spring:
+  profiles:
+    active: dev
+
+mybatis-plus:
+  configuration:
+    # 关闭二级缓存
+    cache-enabled: false
+    # 设置本地缓存作用域
+    local-cache-scope: SESSION
